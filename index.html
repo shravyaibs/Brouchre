@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-Cube Solutions Brochure</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0b1f3a;
+}
+.features {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-box {
+  width: 60%;
+  padding: 15px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 10px;
+}
+/* PAGE */
+.page {
+  width: 210mm;
+  height: 297mm;
+  margin: auto;
+  padding: 35px;
+  background: #0b1f3a;
+  color: white;
+  position: relative;
+}
+
+/* GOLD BORDER */
+.page::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 2px solid #c9a74d;
+}
+
+/* PAGE 1 */
+.hero {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.logo {
+  height: 220px;
+  width: auto;
+  display: block;
+  margin: 0 auto 20px auto;
+  object-fit: contain;
+  border-radius:100px;
+}
+
+.hero h1 {
+  font-size: 70px;
+  font-weight: 800;
+}
+
+.tagline {
+  color: #c9a74d;
+  font-size: 20px;
+}
+
+.subtext {
+  font-size: 17px;
+  margin-top: 10px;
+}
+
+/* TITLES */
+.section-title {
+  text-align: center;
+  font-weight: 700;
+}
+
+.section-title::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background: #c9a74d;
+  display: block;
+  margin: 10px auto 20px;
+}
+
+/* GRID CARDS */
+.card-box {
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  padding: 8px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.1);
+  height: 100%;
+}
+
+.card-box img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.card-box h6 {
+  margin-top: 5px;
+  font-size: 13px;
+  color: #c9a74d;
+}
+
+.card-box ul {
+  padding-left: 15px;
+  text-align: left;
+  font-size: 10px;
+  margin-bottom: 0;
+}
+
+/* PAGE 2 FIT */
+.page:nth-child(2) .row {
+  height: 235mm;
+}
+
+/* PAGE 3 */
+.last-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.features {
+  margin-top: 20px;
+}
+
+.feature-box {
+  text-align: center;
+  padding: 20px;
+}
+
+.icon {
+  color: #c9a74d;
+}
+
+.contact-box {
+  text-align: center;
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* PRINT */
+@media print {
+  @page { size: A4; margin: 0; }
+
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    page-break-after: always;
+  }
+
+  .page:last-child {
+    page-break-after: auto;
+  }
+
+  .no-print {
+    display: none;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<button onclick="window.print()" class="btn btn-light no-print" style="position:fixed; top:20px; right:20px;">
+Print / Save PDF
+</button>
+
+<!-- PAGE 1 -->
+<div class="page">
+  <div class="hero">
+    <img src="logo.jpg" class="logo">
+    <h1>S-CUBE SOLUTIONS</h1>
+    <p class="tagline">Empowering Identity, Branding & Printing Excellence</p>
+    <p class="subtext">School, College & Corporate Branding Partner</p>
+    <p class="subtext">ID Cards • Lanyards • Ties • Belts • Diaries • Certificates & More</p>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+<h2 class="section-title">Our Solutions</h2>
+
+<div class="row g-2">
+
+<!-- ALL ITEMS -->
+<div class="col-4"><div class="card-box"><img src="https://static.vecteezy.com/system/resources/previews/012/177/847/non_2x/professional-id-card-design-free-vector.jpg"><h6>ID Cards</h6><ul><li>Secure</li><li>Stylish</li></ul></div></div>
+<div class="col-4"><div class="card-box"><img src="https://m.media-amazon.com/images/I/51rE7yQSUWL._AC_UF1000,1000_QL80_.jpg"><h6>Lanyards</h6><ul><li>Durable</li><li>Branded</li></ul></div></div>
+<div class="col-4"><div class="card-box"><img src="https://m.media-amazon.com/images/I/41PlVb2cJhL._AC_.jpg"><h6>Ties</h6><ul><li>Professional</li><li>Premium</li></ul></div></div>
+
+<div class="col-4"><div class="card-box"><img src="https://m.media-amazon.com/images/I/81nUc+1gDML._AC_UY1100_.jpg"><h6>Belts</h6><ul><li>Durable</li><li>Comfort</li></ul></div></div>
+<div class="col-4"><div class="card-box"><img src="https://m.media-amazon.com/images/I/91OjtxFRhPL.jpg"><h6>Diaries</h6><ul><li>Elegant</li><li>Useful</li></ul></div></div>
+<div class="col-4"><div class="card-box"><img src="https://img.freepik.com/premium-vector/download-official-certificate-border-design_591367-49.jpg"><h6>Certificates</h6><ul><li>Custom</li><li>Premium</li></ul></div></div>
+
+<div class="col-4"><div class="card-box"><img src="https://m.media-amazon.com/images/I/61YUnPKdXtL.jpg"><h6>Files</h6><ul><li>Organized</li><li>Branded</li></ul></div></div>
+<div class="col-4"><div class="card-box"><img src="https://marketplace.canva.com/EAE3X7KzB_Y/1/0/1131w/canva-blue-white-classroom-report-card-wdFD2zdskUo.jpg"><h6>Report Cards</h6><ul><li>Clear</li><li>Custom</li></ul></div></div>
+<div class="col-4"><div class="card-box"><img src="https://rosebudschoolliluah.in/wp-content/uploads/2021/05/Rbl_-21.jpg"><h6>Group Photos</h6><ul><li>Framed</li><li>Events</li></ul></div></div>
+
+<div class="col-4"><div class="card-box"><img src="https://m.media-amazon.com/images/I/71zQpFNp5ZL._AC_UY1100_.jpg"><h6>Keychains</h6><ul><li>Custom</li><li>Compact</li></ul></div></div>
+<div class="col-4"><div class="card-box"><img src="https://5.imimg.com/data5/SELLER/Default/2023/2/KT/YZ/PT/115512008/school-white-socks-500x500.jpg"><h6>Socks</h6><ul><li>Comfort</li><li>Daily</li></ul></div></div>
+<div class="col-4"><div class="card-box"><img src="https://m.media-amazon.com/images/I/51Tiqr+ncBL._AC_UY1000_.jpg"><h6>Shoes</h6><ul><li>Durable</li><li>Comfort</li></ul></div></div>
+
+<div class="col-4"><div class="card-box"><img src="https://resources.eventgroove.com/images/redesign/2024/tos/badges-header-kit.png"><h6>Event Badges</h6><ul><li>QR</li><li>Events</li></ul></div></div>
+<div class="col-4"><div class="card-box"><img src="https://image.made-in-china.com/2f0j00hcobgnDZwskN/Uniform-for-Educational-Institutions-Long-Sleeve-Kids-Evening-Gowns-School-Attire.webp"><h6>Attire</h6><ul><li>Formal</li><li>Comfort</li></ul></div></div>
+
+<div class="col-4"><div class="card-box"><img src="https://www.morewithprint.com/wp-content/uploads/2019/08/bifold-brochure-01.jpg"><h6>Brochures</h6><ul><li>Marketing</li><li>Design</li></ul></div></div>
+<div class="col-4"><div class="card-box"><img src="https://fiverr-res.cloudinary.com/image/upload/w_880/f_auto,q_auto/v1/attachments/generic_asset/asset/308730cee34d6c03c44b6d678cf436ba-1701953123578/How%20to%20Design%20a%20Business%20Card%20%28A%20Beginner%27s%20Guide%29.jpg"><h6>Business Cards</h6><ul><li>Premium</li><li>Custom</li></ul></div></div>
+
+</div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page last-page">
+
+    <!-- TOP SECTION -->
+    <div class="top-section">
+      <h2 class="section-title">Why Choose Us</h2>
+  
+      <div class="features">
+        <div class="feature-box">
+          <i class="fas fa-gem fa-2x icon"></i>
+          <p>Premium Quality</p>
+        </div>
+  <br>
+  <br>
+        <div class="feature-box">
+          <i class="fas fa-bolt fa-2x icon"></i>
+          <p>Fast Delivery</p>
+        </div>
+        <br>
+        <br>
+        <div class="feature-box">
+          <i class="fas fa-headset fa-2x icon"></i>
+          <p>Support</p>
+        </div>
+      </div>
+    </div>
+  
+    <!-- MIDDLE SECTION -->
+    <div class="middle-section">
+      <h2 class="section-title">Contact Us</h2>
+  
+      <div class="contact-box">
+        <i class="fas fa-phone fa-2x icon"></i>
+        <p class="mt-2">
+          +91 8919613535 <br>
+          +91 9052341345
+        </p>
+      </div>
+    </div>
+  
+    <!-- FOOTER -->
+    <div class="footer">
+      © 2026 S-Cube Solutions
+    </div>
+  
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
